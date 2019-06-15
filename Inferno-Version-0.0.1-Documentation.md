@@ -42,7 +42,7 @@ This function simulates a fire upon a given grid by initializing a fire at a ran
 
 ---
 
-`inferno.spread_fixed_fire(grid_found, start)
+`inferno.spread_fixed_fire(grid_found, start)`
 
 ---
 
